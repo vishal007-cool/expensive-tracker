@@ -1,0 +1,61 @@
+{
+  "name": "alll-react-projects",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+
+  "homepage": "https://vishal007-cool.github.io/expensive-tracker/",
+
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "lint": "eslint .",
+    "predeploy": "npm run build",
+    "deploy": "gh-pages -d dist"
+  },
+
+  "dependencies": {
+    "@clerk/nextjs": "^6.36.1",
+    "@types/react-beautiful-dnd": "^13.1.8",
+    "bcrypt": "^6.0.0",
+    "bcryptjs": "^3.0.3",
+    "cors": "^2.8.5",
+    "express": "^5.2.1",
+    "fastify": "^5.6.2",
+    "firebase": "^12.6.0",
+    "jsonwebtoken": "^9.0.3",
+    "lucide-react": "^0.556.0",
+    "mongoose": "^9.0.1",
+    "nodemailer": "^7.0.11",
+    "openai": "^6.10.0",
+    "qrcode.react": "^4.2.0",
+    "razorpay": "^2.9.6",
+    "react": "^19.2.1",
+    "react-beautiful-dnd": "^13.1.1",
+    "react-dom": "^19.2.1",
+    "react-router-dom": "^7.10.1"
+  },
+
+  "devDependencies": {
+    "@eslint/js": "^9.39.1",
+    "@tailwindcss/vite": "^4.1.17",
+    "@types/node": "^24.10.2",
+    "@types/react": "^19.2.5",
+    "@types/react-dom": "^19.2.3",
+    "@vitejs/plugin-react": "^5.1.2",
+    "autoprefixer": "^10.4.22",
+    "daisyui": "^5.5.8",
+    "eslint": "^9.39.1",
+    "eslint-plugin-react-hooks": "^7.0.1",
+    "eslint-plugin-react-refresh": "^0.4.24",
+    "gh-pages": "^6.3.0",
+    "globals": "^16.5.0",
+    "postcss": "^8.5.6",
+    "tailwindcss": "^4.1.17",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3",
+    "vite": "^7.2.4",
+    "vite-plugin-pwa": "^1.2.0"
+  }
+}
