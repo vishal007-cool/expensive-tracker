@@ -1,0 +1,1 @@
+{"name":"Expense Tracker App","short_name":"Expenses","start_url":"/expensive-tracker/","display":"standalone","background_color":"#ffffff","theme_color":"#42b883","lang":"en","scope":"/expensive-tracker/","icons":[{"src":"pwa-192x192.png","sizes":"192x192","type":"image/png","purpose":"any"},{"src":"pwa-512x512.png","sizes":"512x512","type":"image/png","purpose":"any"}]}
